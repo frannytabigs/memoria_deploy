@@ -86,7 +86,7 @@ INSERT INTO users
      password_hash, name, session_token,
      created_at, updated_at, deleted_at, created_by, updated_by)
 VALUES
-    (1, 'admin', 'Administrator', 'Verified', 'admin@gmail.com', '+639293456789',
+    (1, 'admin', 'Administrator', 'Verified', 'admin@gmail.com', '+639905905480',
      '$2y$12$YtdLBOCGz5.WcnxtHGPBx.eg4yRaijZUBMOYuw9GVAxkp670BXW0y',
      'Administrator', NULL,
      '2026-10-11 01:37:40', '2026-10-11 01:37:57', NULL, NULL, NULL);
@@ -476,7 +476,7 @@ INSERT INTO payments
      deleted_at, created_by, updated_by)
 VALUES
     ('0046876781312', 'GCash', 70.00, 'asdasdasdasd',
-     '+639154570385', 'sssss@gmail.com', 'ssssss',
+     '+639904567890', 'sssss@gmail.com', 'ssssss',
      'Pasuga / Lighting',
      'https://lh3.googleusercontent.com/pw/AP1GczNF6uNbzhA1JChzgLOwuBHO_TNKihx3ollL2QV6o6v2L1LnMV2E2fXNbASlQ_6jgHrsNrbSWLkPtXE3VtryS8StLa2_h5o5Sk33khOu5HK8winPmVKK0GCaZOI4244kEAZ2Vt_8Dp4X-Trw-e37tKUV=w395-h878-s-no-gm?authuser=0',
      NULL, NULL, 'For pasuga', NULL, NULL, NULL, NULL, NULL);
