@@ -396,7 +396,7 @@ INSERT INTO users
      password_hash, name, session_token,
      created_at, updated_at, deleted_at, created_by, updated_by)
 VALUES
-    (1, 'admin', 'Administrator', 'Verified', 'admin@gmail.com', '+639293456789',
+    (1, 'admin', 'Administrator', 'Verified', 'admin@gmail.com', '+639283932467',
      '$2y$12$YtdLBOCGz5.WcnxtHGPBx.eg4yRaijZUBMOYuw9GVAxkp670BXW0y',
      'Administrator', NULL,
      '2026-10-11 01:37:40', '2026-10-11 01:37:57', NULL, NULL, NULL);
@@ -423,9 +423,9 @@ VALUES
 (14, 'payment_channels_list', '["Maya", "GoTyme", "Maribank", "GCash"]', 'Payment Channels', '2026-10-11 19:05:43', '2026-10-11 19:05:50', NULL, 1, 1),
 (15, 'payment_purposes_list', '["Pasuga / Lighting", "Burial Fee"]', 'Purposes of Payment', '2026-10-11 19:05:43', '2026-10-11 19:05:50', NULL, 1, 1),
 (31, 'main_color', '#0f172a', 'UI Primary Color', '2026-10-11 19:09:11', '2026-10-11 19:09:20', NULL, 1, 1),
-(32, 'people_name_1', 'Ms. Rosemarie U. Chavez', 'Report Signatory 1 Name', '2026-10-11 19:09:11', '2026-10-11 19:09:20', NULL, 1, 1),
+(32, 'people_name_1', 'Ms. sdsd U. sdsdsd', 'Report Signatory 1 Name', '2026-10-11 19:09:11', '2026-10-11 19:09:20', NULL, 1, 1),
 (33, 'people_title_1', 'OIC, Department of General Services', 'Report Signatory 1 Title', '2026-10-11 19:09:11', '2026-10-11 19:09:20', NULL, 1, 1),
-(34, 'people_name_2', 'Ar. Maria Aileen A. Paragsa', 'Report Signatory 2 Name', '2026-10-11 19:09:11', '2026-10-11 19:09:20', NULL, 1, 1),
+(34, 'people_name_2', 'Ar. asads sdsdsdsd A. sdsd', 'Report Signatory 2 Name', '2026-10-11 19:09:11', '2026-10-11 19:09:20', NULL, 1, 1),
 (35, 'people_title_2', 'Admin Division Chief', 'Report Signatory 2 Title', '2026-10-11 19:09:11', '2026-10-11 19:09:20', NULL, 1, 1),
 (36, 'cemetery_map_images', 'cemetery_map_image.png', 'For the cemetery map backgound image', '2026-11-04 22:50:13', '2026-11-04 22:50:13', NULL, 1, 1),
 (37, 'barangay_options', '["Alang-alang", "Bakilid", "Banilad", "Basak", "Cabancalan", "Cambaro", "Canduman", "Casuntingan", "Casili", "Centro", "Cubacub", "Guizo", "Ibabao-Estancia", "Jagobiao", "Labogon", "Looc", "Maguikay", "Mantuyong", "Opao", "Pakna-an", "Pagsabungan", "Subangdaku", "Tabok", "Tingub", "Tipolo", "Umapad"]', 'Barangay Options', '2026-11-04 22:50:13', '2026-11-04 22:50:13', NULL, 1, 1),
